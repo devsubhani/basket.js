@@ -30,7 +30,7 @@
       "url": "sindresorhus.com"
     },
     {
-      "name": "Andrée Hansson",
+      "name": "Andr\u00e9e Hansson",
       "email": "peolanha@gmail.com",
       "url": "andreehansson.se"
     },
@@ -57,7 +57,7 @@
   "main": "lib/basket",
   "repository": "addyosmani/basket.js",
   "scripts": {
-    "dev": "grunt",
+    "dev": "node init && grunt",
     "test": "bower install && grunt test"
   },
   "devDependencies": {
